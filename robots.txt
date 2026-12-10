@@ -3,6 +3,7 @@ User-agent: *
 Allow: /
 Disallow: /admin/
 Disallow: /private/
+Disallow: /jobs/
 
 # AI Bots
 User-agent: GPTBot
